@@ -4,6 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Il mio primo sito – 2026</title>
+    <meta
+      name="description"
+      content="One-page portfolio di Alessio Laurito: progetti, competenze e contatti."
+    />
 
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,24 +18,337 @@
     />
 
     <link rel="stylesheet" href="./style.css" />
+    <script defer src="./script.js"></script>
   </head>
 
   <body>
-    <main class="card">
-      <h1>alessio laurito</h1>
+    <!-- Navbar fissa -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" data-scroll>
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Alessio Laurito</span>
+        </a>
 
-      <img
-        class="hero"
-        src="https://picsum.photos/400/300"
-        alt="Immagine di esempio"
-        width="400"
-        height="300"
-        loading="lazy"
-      />
+        <nav class="nav" aria-label="Navigazione principale">
+          <a class="nav-link" href="#home" data-scroll>Home</a>
+          <a class="nav-link" href="#about" data-scroll>About</a>
+          <a class="nav-link" href="#projects" data-scroll>Projects</a>
+          <a class="nav-link" href="#contact" data-scroll>Contact</a>
+        </nav>
 
-      <p>Benvenuti! Questo è il mio primo sito deployato con Vercel 🚀</p>
+        <button
+          class="icon-button"
+          type="button"
+          id="themeToggle"
+          aria-label="Attiva/disattiva dark mode"
+          aria-pressed="false"
+          title="Dark mode"
+        >
+          <!-- Icona luna/sole (cambia con CSS) -->
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
 
-      <a class="button" href="mailto:tuo@email.com">Contattami</a>
+    <main id="home">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <!-- Commento utile: qui puoi cambiare headline e role -->
+            <h1>Ciao, sono <span class="grad">Alessio Laurito</span></h1>
+            <p class="subtitle">Sviluppatore Web / Appassionato di AI</p>
+
+            <div class="cta-row">
+              <a class="button primary" href="#projects" data-scroll
+                >Scopri i miei progetti</a
+              >
+              <a class="button ghost" href="mailto:alessio@example.com"
+                >Contattami</a
+              >
+            </div>
+
+            <p class="micro">
+              Benvenuti! Questo è il mio primo sito deployato con Vercel 🚀
+            </p>
+          </div>
+
+          <div class="hero-media" aria-hidden="true">
+            <img
+              class="avatar"
+              src="https://picsum.photos/500/500"
+              alt=""
+              width="320"
+              height="320"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container section-grid">
+          <div class="about-media">
+            <img
+              class="about-photo"
+              src="https://picsum.photos/600/600"
+              alt="Foto profilo di esempio"
+              width="520"
+              height="520"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-copy">
+            <h2>About</h2>
+            <p>
+              Mi piace costruire esperienze web pulite, veloci e responsive. Sto
+              consolidando le basi (HTML, CSS, JavaScript) e imparando a
+              pubblicare i miei progetti online in modo professionale.
+            </p>
+            <p>
+              Sono curioso per natura: mi interessa capire “come funziona”,
+              sperimentare e iterare. Negli ultimi mesi sto esplorando anche il
+              mondo dell’AI applicata allo sviluppo.
+            </p>
+            <p>
+              Obiettivo: creare progetti piccoli ma solidi, con un’attenzione
+              speciale a UI, accessibilità e dettagli.
+            </p>
+
+            <h3 class="subhead">Skills</h3>
+            <!-- Commento utile: puoi modificare percentuali e nomi -->
+            <ul class="skills" role="list">
+              <li class="skill">
+                <span class="skill-name">HTML</span>
+                <span class="bar" style="--p: 85%"><span></span></span>
+              </li>
+              <li class="skill">
+                <span class="skill-name">CSS</span>
+                <span class="bar" style="--p: 78%"><span></span></span>
+              </li>
+              <li class="skill">
+                <span class="skill-name">JavaScript</span>
+                <span class="bar" style="--p: 70%"><span></span></span>
+              </li>
+              <li class="skill">
+                <span class="skill-name">Git</span>
+                <span class="bar" style="--p: 65%"><span></span></span>
+              </li>
+              <li class="skill">
+                <span class="skill-name">Vercel</span>
+                <span class="bar" style="--p: 60%"><span></span></span>
+              </li>
+              <li class="skill">
+                <span class="skill-name">Cursor AI</span>
+                <span class="bar" style="--p: 72%"><span></span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p class="section-lead">
+              Una selezione di mini-progetti. Sostituisci “Demo/GitHub” con i
+              link reali quando li hai.
+            </p>
+          </div>
+
+          <div class="grid">
+            <article class="card project">
+              <img
+                class="project-img"
+                src="https://picsum.photos/seed/project-1/900/600"
+                alt="Anteprima progetto 1"
+                width="900"
+                height="600"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>Portfolio One‑Page</h3>
+                <p>
+                  Landing personale con sezioni, griglia progetti, dark mode e
+                  smooth scroll.
+                </p>
+                <div class="badges">
+                  <span class="badge">HTML</span>
+                  <span class="badge">CSS</span>
+                  <span class="badge">JS</span>
+                </div>
+                <div class="actions">
+                  <a class="button small primary" href="#" target="_blank"
+                    >Demo</a
+                  >
+                  <a class="button small ghost" href="#" target="_blank"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card project">
+              <img
+                class="project-img"
+                src="https://picsum.photos/seed/project-2/900/600"
+                alt="Anteprima progetto 2"
+                width="900"
+                height="600"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>To‑Do App</h3>
+                <p>
+                  Piccola web app con localStorage, filtri e UI minimale ma
+                  curata.
+                </p>
+                <div class="badges">
+                  <span class="badge">HTML</span>
+                  <span class="badge">CSS</span>
+                  <span class="badge">JS</span>
+                </div>
+                <div class="actions">
+                  <a class="button small primary" href="#" target="_blank"
+                    >Demo</a
+                  >
+                  <a class="button small ghost" href="#" target="_blank"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="card project">
+              <img
+                class="project-img"
+                src="https://picsum.photos/seed/project-3/900/600"
+                alt="Anteprima progetto 3"
+                width="900"
+                height="600"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>Mini Weather UI</h3>
+                <p>
+                  Interfaccia responsive con componenti riutilizzabili e focus
+                  su tipografia e spaziature.
+                </p>
+                <div class="badges">
+                  <span class="badge">HTML</span>
+                  <span class="badge">CSS</span>
+                  <span class="badge">JS</span>
+                </div>
+                <div class="actions">
+                  <a class="button small primary" href="#" target="_blank"
+                    >Demo</a
+                  >
+                  <a class="button small ghost" href="#" target="_blank"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2>Contact</h2>
+            <p class="section-lead">
+              Compila il form: per ora invia una mail (mailto).
+            </p>
+          </div>
+
+          <!-- Nota: mailto non è un backend, è solo un placeholder -->
+          <form
+            class="form card"
+            action="mailto:alessio@example.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-grid">
+              <label class="field">
+                <span>Nome</span>
+                <input name="name" type="text" placeholder="Il tuo nome" />
+              </label>
+
+              <label class="field">
+                <span>Email</span>
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="nome@email.com"
+                />
+              </label>
+
+              <label class="field field-full">
+                <span>Messaggio</span>
+                <textarea
+                  name="message"
+                  rows="6"
+                  placeholder="Scrivi qui..."
+                ></textarea>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="button primary" type="submit">Invia</button>
+              <a class="button ghost" href="mailto:alessio@example.com"
+                >Scrivi via email</a
+              >
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <small>© 2026 Alessio Laurito</small>
+
+        <div class="social" aria-label="Social links">
+          <!-- Commento utile: sostituisci i link con i tuoi profili -->
+          <a class="social-link" href="#" target="_blank" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.77.6-3.35-1.18-3.35-1.18-.45-1.15-1.1-1.46-1.1-1.46-.9-.61.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.21-.25-4.54-1.11-4.54-4.95 0-1.1.39-2 1.03-2.71-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.6 9.6 0 0 1 12 6.8c.85 0 1.71.12 2.51.34 1.9-1.3 2.74-1.03 2.74-1.03.55 1.38.2 2.4.1 2.65.64.71 1.03 1.61 1.03 2.71 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"
+              />
+            </svg>
+          </a>
+
+          <a class="social-link" href="#" target="_blank" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 18.34V10.5H5.67v7.84h2.67ZM7 9.33a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1Zm11.34 9.01v-4.28c0-2.29-1.22-3.35-2.84-3.35-1.31 0-1.9.72-2.23 1.23v-1.05h-2.67c.04.7 0 7.45 0 7.45h2.67v-4.16c0-.22.02-.45.08-.6.18-.45.6-.92 1.3-.92.92 0 1.29.7 1.29 1.72v3.96h2.67Z"
+              />
+            </svg>
+          </a>
+
+          <a
+            class="social-link"
+            href="mailto:alessio@example.com"
+            aria-label="Email"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
